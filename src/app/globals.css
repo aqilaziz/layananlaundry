@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+body {
+  @apply antialiased;
+}
+
+/* DatePicker Overrides for Dark Mode */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker {
+  @apply !border-slate-700 !bg-slate-900 !font-sans !text-slate-100;
+}
+
+.react-datepicker__header {
+  @apply !border-slate-700 !bg-slate-800 !text-slate-100;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  @apply !text-slate-100;
+}
+
+.react-datepicker__day {
+  @apply !text-slate-200;
+}
+
+.react-datepicker__day:hover {
+  @apply !bg-emerald-600 !text-white;
+}
+
+.react-datepicker__day--selected {
+  @apply !bg-emerald-500 !text-slate-950;
+}
+
+.react-datepicker__day--selected:hover {
+  @apply !bg-emerald-400;
+}
+
+.react-datepicker__day--keyboard-selected {
+  @apply !bg-emerald-500/50 !text-white;
+}
+
+.react-datepicker__time-container {
+  @apply !border-l-slate-700 !bg-slate-900;
+}
+
+.react-datepicker__time-container .react-datepicker__time {
+  @apply !bg-slate-900;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item {
+  @apply !text-slate-200;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item:hover {
+  @apply !bg-slate-800;
+}
+
+.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list li.react-datepicker__time-list-item--selected {
+  @apply !bg-emerald-500 !text-slate-950;
+}
+
+.react-datepicker__input-container input {
+  @apply w-full;
+}

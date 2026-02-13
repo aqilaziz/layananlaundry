@@ -1,0 +1,23 @@
+{
+    "name": "Laundry Pondok Putra",
+    "short_name": "LaundryPP",
+    "description": "Aplikasi Manajemen Laundry",
+    "start_url": "/dashboard",
+    "display": "standalone",
+    "background_color": "#020617",
+    "theme_color": "#020617",
+    "icons": [
+        {
+            "src": "/icons/laundry-icon.svg",
+            "sizes": "192x192 512x512",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "/icons/laundry-icon.svg",
+            "sizes": "192x192 512x512",
+            "type": "image/svg+xml",
+            "purpose": "maskable"
+        }
+    ],
+    "orientation": "portrait"
+}
