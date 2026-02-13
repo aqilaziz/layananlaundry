@@ -579,7 +579,7 @@ export default function NewOrderPage() {
                       <div className="flex items-center justify-between gap-2 text-xs md:flex-col md:items-end">
                         <span className="font-medium text-slate-100">
                           Rp{" "}
-                          {(item.quantity * item.unit_price).toLocaleString(
+                          {(Number(item.quantity) * Number(item.unit_price)).toLocaleString(
                             "id-ID",
                           )}
                         </span>
